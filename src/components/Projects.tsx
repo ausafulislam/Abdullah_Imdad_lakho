@@ -1,8 +1,42 @@
-import { useRef } from "react";
-import { ArrowRight } from "lucide-react";
+import { useRef, type ReactNode } from "react";
+import { ArrowUpRight } from "lucide-react";
 import { PROJECTS, type Project } from "../data/projects";
 import { batchReveal, gsap, useGSAP, MOTION_OK, REVEAL, REVEAL_START } from "../lib/gsap";
+import { GitHubIcon } from "./icons";
 import { PROJECT_PREVIEWS } from "./ProjectPreviews";
+import { cn } from "../utils/cn";
+
+/**
+ * A project's Live Demo or GitHub button. Until its URL is added in
+ * src/data/projects.ts, it keeps the same look but is not a link: it can't be
+ * clicked and is not in the tab order.
+ */
+function ProjectLink({
+  href,
+  project,
+  className,
+  children,
+}: {
+  href: string;
+  project: string;
+  className: string;
+  children: ReactNode;
+}) {
+  if (!href) {
+    return (
+      <span className={cn(className, "pointer-events-none")}>
+        {children}
+        <span className="sr-only">: {project} (link coming soon)</span>
+      </span>
+    );
+  }
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
+      {children}
+      <span className="sr-only">: {project} (opens in a new tab)</span>
+    </a>
+  );
+}
 
 function ProjectCard({ project }: { project: Project }) {
   const Preview = PROJECT_PREVIEWS[project.id];
@@ -23,18 +57,22 @@ function ProjectCard({ project }: { project: Project }) {
             </li>
           ))}
         </ul>
-        <div className="mt-auto pt-5">
-          <a href={project.path} className="btn btn-outline btn-sm">
-            View Project<span className="sr-only">: {project.name}</span>
-            <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
-          </a>
+        <div className="mt-auto flex flex-wrap gap-2 pt-5">
+          <ProjectLink href={project.links.live} project={project.name} className="btn btn-dark btn-sm">
+            Live Demo
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </ProjectLink>
+          <ProjectLink href={project.links.github} project={project.name} className="btn btn-outline btn-sm">
+            <GitHubIcon className="h-4 w-4" />
+            GitHub
+          </ProjectLink>
         </div>
       </div>
     </article>
   );
 }
 
-/** Landing-page section linking to the three project pages. */
+/** Landing-page section: three practice projects with Live Demo and GitHub buttons. */
 export default function Projects() {
   const root = useRef<HTMLElement>(null);
 
@@ -61,11 +99,11 @@ export default function Projects() {
               <span className="eyebrow">Projects</span>
             </span>
             <span className="sr-only">: </span>
-            Working apps you can try right here.
+            Putting what I learn into practice.
           </h2>
           <p className="max-w-[24rem] text-sm leading-relaxed text-muted">
-            Practice projects built with React and TypeScript. Each one runs on its own page and works with your own
-            entries or live data.
+            Practice projects built with React and TypeScript, from planning tasks to tracking expenses and checking the
+            weather.
           </p>
         </div>
 

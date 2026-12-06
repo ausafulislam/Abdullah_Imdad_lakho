@@ -1,8 +1,8 @@
 /**
  * Single source of truth for portfolio content and contact details.
  * Components only render what is defined here — keep it factual: no invented
- * experience, clients or achievements. The projects (src/data/projects.ts) are
- * real, working apps in this repository.
+ * experience, clients or achievements. The practice projects shown in the
+ * Projects section are defined in src/data/projects.ts.
  */
 
 /* ------------------------------------------------------------------ */
