@@ -25,8 +25,8 @@ personal portfolio website.
 ## Project overview
 
 A single-page portfolio that presents Abdullah's academic journey: who he is, his education, the
-areas he is interested in, the skills he is building, how he learns, his certificates and results,
-and how to get in touch.
+areas he is interested in, the skills he is building, a few practice projects, how he learns, his
+certificates, and how to get in touch.
 
 It is a fully static site. At build time React renders the page into **one self-contained
 `index.html`**, with all JavaScript and CSS inlined and the page content already in the HTML. It
@@ -39,28 +39,33 @@ needs no server and runs on any static host. In the browser, React takes over th
 BS Artificial Intelligence student at Dawood University of Engineering and Technology (DUET),
 Karachi, Pakistan.
 
-- **Education:** BS Artificial Intelligence, DUET (2026 – present); Intermediate, D.J. Sindh
-  Science College (completed); S.S.C.-II, Noor Eastern Collegiate, Nawabshah (2024)
+- **Education:** BS Artificial Intelligence, DUET (2026 – present); HSC, completed from D.J. Sindh
+  Science College; SSC, completed from Noor Eastern Collegiate, Nawabshah
 - **Interests:** artificial intelligence, software development, programming, machine learning,
   data and analytics, technology
 - **Currently learning:** C programming, AI fundamentals, maths for computing, data-analysis
   fundamentals and Microsoft Office tools
 - **Achievements:** Certificate of Participation, 15th Maarif Inter-School Maths Olympiad (2019);
-  Certificate of Participation, ICATS English Linguistics Contest 2020; S.S.C.-II Annual
-  Examination 2024, 884/1100, Grade A1
+  Certificate of Participation, ICATS English Linguistics Contest 2020; Secondary School
+  Certificate (SSC), 2024
+- **Projects:** three practice projects: a Personal Task Manager, an Expense Tracker and a
+  Weather Dashboard
 - **Open to** internships and collaboration
 
-All of this content lives in `src/data/portfolio.ts`.
+This content lives in `src/data/portfolio.ts`; the projects live in `src/data/projects.ts`.
 
 ## Features
 
 - **Sections:** Hero, About (with an education timeline), Areas of Interest and Skills in
-  Progress, How I Learn, Achievements, Contact, and Footer.
+  Progress, Projects, How I Learn, Achievements, Contact, and Footer.
 - **Pre-rendered HTML.** The full page content is in the HTML file, so it is readable without
   JavaScript (search engines, link previews, assistive technology, slow devices).
 - **Animated hero statistics.** The numbers count up from 0 to 6+, 18+ and 3+ when they come into
   view.
-- **Oversized footer wordmark.** "Abdullah" set across the full content width, under the logo,
+- **Logo.** "Abdullah" in Plus Jakarta Sans ExtraBold, the site's own typeface, converted to
+  vector outlines (`public/logo.svg`), so it looks the same everywhere without loading a font. The
+  favicon and app icons use its letter "A".
+- **Oversized footer wordmark.** "Abdullah" set across the full content width, under the name,
   navigation and contact links.
 - **Smooth scrolling and navigation.** Lenis smooth scrolling; the navbar marks the current
   section, and in-page links move keyboard focus to the section they open.
@@ -80,6 +85,18 @@ The form has **no backend**. Submitting it composes the enquiry and opens
 nothing itself. The confirmation panel also offers copy-to-clipboard and `mailto:` fallbacks in
 case the tab is blocked or WhatsApp is missing. To use a form service instead, replace
 `handleSubmit` in `src/components/Contact.tsx`.
+
+### Projects section
+
+Three cards, one per practice project. Each card shows a preview image, the project's name, a
+short description, the technologies used, and **Live Demo** and **GitHub** buttons. The preview
+images are drawn in code (`src/components/ProjectPreviews.tsx`), so they stay sharp at any size
+and add no image downloads.
+
+The projects themselves are not part of this site. Their text and links live in
+`src/data/projects.ts`: put each URL in `links.live` and `links.github`. Until a URL is added, its
+button is shown but is not clickable, and screen readers announce it as "link coming soon". Once
+added, links open in a new tab.
 
 ## Technologies used
 
@@ -115,7 +132,7 @@ Defined in `@theme` at the top of `src/index.css`. Minimal and monochrome, with 
 index.html                 # <head>: SEO meta, Open Graph, icons, JSON-LD, preloads, intro guard
 vite.config.ts             # Vite config + the build-time pre-render plugin
 public/                    # copied to dist/ as is
-  logo.svg                 # official logo (vector)
+  logo.svg                 # "Abdullah" logo (vector)
   favicon.ico favicon.svg apple-touch-icon.png
   icon-192.png icon-512.png icon-maskable-512.png site.webmanifest
   robots.txt sitemap.xml   # crawl rules and sitemap
@@ -129,11 +146,12 @@ src/
   App.tsx                  # section order, skip link, smooth-scroll provider
   index.css                # Tailwind import, @theme tokens, component classes
   data/portfolio.ts        # all portfolio content (edit this first)
+  data/projects.ts         # the three projects: text, technologies, GitHub and live links
   lib/gsap.ts              # GSAP + ScrollTrigger setup and shared reveal presets
   hooks/usePortfolio.ts    # useMediaQuery, useScrolledPast
   utils/cn.ts              # class-name helper
-  components/              # Navbar Hero About Work Process Achievements Contact Footer
-                           # SmoothScroll ErrorBoundary icons
+  components/              # Navbar Hero About Work Projects Process Achievements Contact Footer
+                           # ProjectPreviews SmoothScroll ErrorBoundary icons
 ```
 
 | Image | Used for |
@@ -149,6 +167,7 @@ src/
 | To change | Edit |
 | --- | --- |
 | Any profile, section or contact content | `src/data/portfolio.ts` |
+| Projects: names, descriptions, technologies, GitHub and live links | `src/data/projects.ts` |
 | Section headings | the section's component in `src/components/` |
 | Colours, type, buttons | `@theme` and component classes in `src/index.css` |
 | Animation presets | `src/lib/gsap.ts`, plus each section's `useGSAP` block |
@@ -210,7 +229,7 @@ What `npm run build` does:
 3. **Hydrates in the browser.** `src/main.tsx` attaches React to the existing markup with
    `hydrateRoot` instead of rendering it again.
 
-The output is `dist/index.html` (about 488 kB, or 151 kB gzipped, including the pre-rendered
+The output is `dist/index.html` (about 519 kB, or 157 kB gzipped, including the pre-rendered
 markup) plus the public assets. Components must stay safe to render on the server: browser-only
 code (`window`, `document`, GSAP, Lenis) belongs in `useGSAP` or `useEffect`, never in the render
 body.
@@ -231,7 +250,7 @@ The setup follows Google's [Search Essentials](https://developers.google.com/sea
 | --- | --- |
 | Title, meta description, self-referencing canonical, robots directives, `lang` | `index.html` |
 | Open Graph and Twitter/X card with a 1200×630 image | `index.html`, `public/images/og-image.png` |
-| Favicons and web app manifest, generated from the official logo | `public/favicon.*`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` |
+| Favicons and web app manifest, with the letter "A" from the logo; bump their `?v=` in `index.html` when they change | `public/favicon.*`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` |
 | Structured data (JSON-LD) | `index.html` |
 | Crawl rules and sitemap | `public/robots.txt`, `public/sitemap.xml` |
 | Pre-rendered content | `vite.config.ts`, `src/entry-server.tsx` |
@@ -304,9 +323,9 @@ markup or file to add. The work here is therefore about clarity and consistency.
 - **No FAQ block.** Every answer it would give (who he is, what and where he studies, his
   interests, his availability) is already stated in the visible sections. Repeating them would
   add text only for search engines.
-- **Honesty guardrails.** There are no invented roles, projects or awards. The olympiad and
-  contest certificates are labelled as participation, and the llms files ask AI tools not to
-  present him as a professional.
+- **Honesty guardrails.** There are no invented roles, clients or awards, and the projects are
+  presented as practice projects. The olympiad and contest certificates are labelled as
+  participation, and the llms files ask AI tools not to present him as a professional.
 
 To see how the site appears in Google's AI features, use Search Console's
 [Generative AI performance report](https://support.google.com/webmasters/answer/16984139).

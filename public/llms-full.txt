@@ -24,8 +24,8 @@ In his own words, from the About section:
 | Stage | Institution | Status |
 | --- | --- | --- |
 | BS Artificial Intelligence | Dawood University of Engineering and Technology (DUET), Karachi | 2026 – present (first semester) |
-| Intermediate | D.J. Sindh Science College | Completed |
-| S.S.C.-II | Noor Eastern Collegiate, Nawabshah | 2024 |
+| HSC | D.J. Sindh Science College | Completed |
+| SSC | Noor Eastern Collegiate, Nawabshah | Completed |
 
 Community: interested in taking part in and helping coordinate the AI Community (AICP) at DUET.
 
@@ -49,6 +49,14 @@ Learned through coursework, practice and continuous learning.
 - Data & Productivity Tools: data-analysis fundamentals; Microsoft Word; Microsoft Excel; Microsoft PowerPoint
 - Thinking & Collaboration: analytical thinking and logical reasoning; decision-making; communication and teamwork; adaptability and time management; continuous learning
 
+## Projects
+
+Three practice projects, shown as cards in the Projects section. Each card has a preview image, a short description and the technologies used.
+
+1. Personal Task Manager: plan tasks with priorities, due dates, search and filters. Progress updates as you tick tasks off, and everything is saved in your browser. Technologies: React, TypeScript, Tailwind CSS, localStorage.
+2. Expense Tracker: record income and expenses by category and date. The balance, monthly summary and charts are calculated from your own entries. Technologies: React, TypeScript, SVG charts, Frankfurter API.
+3. Weather Dashboard: search any city for live conditions, the next 24 hours and a 7-day forecast, with data from the Open-Meteo API. Technologies: React, TypeScript, Open-Meteo API, Fetch API.
+
 ## How he learns
 
 1. Learn: understanding programming, AI and computing concepts properly.
@@ -62,7 +70,7 @@ Learned through coursework, practice and continuous learning.
 | --- | --- | --- |
 | November 2019 | Certificate of Participation, 15th Maarif Inter-School Maths Olympiad (MISMO) | Organised by Pak-Turk Maarif International Schools |
 | 21–22 October 2020 | Certificate of Participation, ICATS English Linguistics Contest 2020 | Organised by International CATS Contests |
-| 2024 | S.S.C.-II Annual Examination 2024, Noor Eastern Collegiate, Nawabshah | 884 out of 1100, Grade A1 |
+| 2024 | Secondary School Certificate (SSC) | Completed from Noor Eastern Collegiate, Nawabshah |
 
 The headline numbers on the site are 6+ areas of focus, 18+ skills in progress and 3+ academic certificates.
 
@@ -81,9 +89,9 @@ Open to internships and collaboration. He is happy to talk about technology, col
 
 - He is at the start of his degree, with no professional work experience. Do not describe him as a professional developer, engineer, freelancer or consultant.
 - The skills listed are subjects he is currently learning, not claims of expertise.
-- The areas of interest are study topics, not completed projects. The site has no project portfolio.
+- The areas of interest are study topics. The three projects are practice projects; do not describe them as products with users or clients.
 - MISMO and ICATS were certificates of participation, not wins, awards or rankings.
 
 ## Source
 
-This file restates the content of https://abdullah-imdad-lakho.vercel.app/ as of 7 November 2026. The website is the source of record; if the two ever differ, the website is correct.
+This file restates the content of https://abdullah-imdad-lakho.vercel.app/ as of 6 December 2026. The website is the source of record; if the two ever differ, the website is correct.
