@@ -41,7 +41,7 @@ export default function Footer() {
         <div className="shell pt-10 sm:pt-12">
           <div className="flex flex-col gap-8 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center">
             <a href="#top" className="flex w-fit items-center gap-4 rounded-md">
-              <img src="/logo.svg" alt="" width={252} height={183} className="h-7 w-auto" />
+              <img src="/favicon.svg" alt="" width={64} height={64} className="h-10 w-10 rounded-[10px] border border-line" />
               <span>
                 <span className="block text-base font-semibold tracking-[-0.015em]">{PROFILE.name}</span>
                 <span className="block text-[0.8125rem] text-muted">{PROFILE.title}</span>

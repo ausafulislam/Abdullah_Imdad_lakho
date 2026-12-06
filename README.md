@@ -62,7 +62,10 @@ This content lives in `src/data/portfolio.ts`; the projects live in `src/data/pr
   JavaScript (search engines, link previews, assistive technology, slow devices).
 - **Animated hero statistics.** The numbers count up from 0 to 6+, 18+ and 3+ when they come into
   view.
-- **Oversized footer wordmark.** "Abdullah" set across the full content width, under the logo,
+- **Logo.** "Abdullah" in Plus Jakarta Sans ExtraBold, the site's own typeface, converted to
+  vector outlines (`public/logo.svg`), so it looks the same everywhere without loading a font. The
+  favicon and app icons use its letter "A".
+- **Oversized footer wordmark.** "Abdullah" set across the full content width, under the name,
   navigation and contact links.
 - **Smooth scrolling and navigation.** Lenis smooth scrolling; the navbar marks the current
   section, and in-page links move keyboard focus to the section they open.
@@ -129,7 +132,7 @@ Defined in `@theme` at the top of `src/index.css`. Minimal and monochrome, with 
 index.html                 # <head>: SEO meta, Open Graph, icons, JSON-LD, preloads, intro guard
 vite.config.ts             # Vite config + the build-time pre-render plugin
 public/                    # copied to dist/ as is
-  logo.svg                 # official logo (vector)
+  logo.svg                 # "Abdullah" logo (vector)
   favicon.ico favicon.svg apple-touch-icon.png
   icon-192.png icon-512.png icon-maskable-512.png site.webmanifest
   robots.txt sitemap.xml   # crawl rules and sitemap
@@ -247,7 +250,7 @@ The setup follows Google's [Search Essentials](https://developers.google.com/sea
 | --- | --- |
 | Title, meta description, self-referencing canonical, robots directives, `lang` | `index.html` |
 | Open Graph and Twitter/X card with a 1200×630 image | `index.html`, `public/images/og-image.png` |
-| Favicons and web app manifest, generated from the official logo | `public/favicon.*`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` |
+| Favicons and web app manifest, with the letter "A" from the logo; bump their `?v=` in `index.html` when they change | `public/favicon.*`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` |
 | Structured data (JSON-LD) | `index.html` |
 | Crawl rules and sitemap | `public/robots.txt`, `public/sitemap.xml` |
 | Pre-rendered content | `vite.config.ts`, `src/entry-server.tsx` |
