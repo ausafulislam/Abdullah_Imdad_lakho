@@ -23,6 +23,47 @@ export function LinkedInIcon({ className }: IconProps) {
   );
 }
 
+/** Instagram mark in the same 24px / 1.6 stroke style as LinkedInIcon. */
+export function InstagramIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+      className={className}
+    >
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="16.95" cy="7.05" r="0.7" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+/** X (formerly Twitter) mark in the same 24px / 1.6 stroke style as LinkedInIcon. */
+export function XIcon({ className }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.6}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+      className={className}
+    >
+      <path d="M4.5 4h4.2l10.8 16h-4.2z" />
+      <path d="M4.5 20l6.28-6.7M13.22 10.7l6.28-6.7" />
+    </svg>
+  );
+}
+
 /**
  * GitHub mark as an outline, matching the lucide icons it sits beside on the
  * project buttons (default 2px stroke). Adapted from lucide's former "github"

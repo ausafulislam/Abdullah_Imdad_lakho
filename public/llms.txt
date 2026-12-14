@@ -1,39 +1,43 @@
 # Abdullah Imdad Lakho
 
-> Portfolio of Abdullah Imdad Lakho, a first-semester BS Artificial Intelligence student at Dawood University of Engineering and Technology (DUET) in Karachi, Pakistan. It covers his education, areas of interest, skills in progress, practice projects, learning approach, certificates and contact details. He is open to internships and collaboration.
+> Portfolio of Abdullah Imdad Lakho, a Bachelor of Science in Artificial Intelligence student at Dawood University of Engineering and Technology in Karachi, Pakistan, admitted on open merit in 2026. It covers his education, areas of interest, the skills he is building, practice projects, learning approach, certificates and contact details. He is available for internships and collaboration.
 
 Key facts, as shown on the site:
 
 - Name: Abdullah Imdad Lakho (also written Abdullah Imdad or Abdullah Lakho)
-- Academic identity: BS Artificial Intelligence student, first semester, 2026 – present
-- University: Dawood University of Engineering and Technology (DUET), Karachi
-- Location: Karachi, Sindh, Pakistan
-- Earlier education: HSC, completed from D.J. Sindh Science College; SSC, completed from Noor Eastern Collegiate, Nawabshah (2024)
-- Areas of interest: Artificial Intelligence, Software Development, Programming, Machine Learning, Data & Analytics, Technology
-- Skills in progress: C programming (variables, loops, conditionals, functions, problem-solving logic); AI fundamentals and intelligent systems; maths for computing; data-analysis fundamentals; Microsoft Word, Excel and PowerPoint; analytical thinking, logical reasoning, decision-making, communication, teamwork, adaptability and time management
-- Achievements: Certificate of Participation, 15th Maarif Inter-School Maths Olympiad (MISMO), November 2019; Certificate of Participation, ICATS English Linguistics Contest 2020; Secondary School Certificate (SSC), 2024, completed from Noor Eastern Collegiate, Nawabshah
+- Academic identity: Bachelor of Science in Artificial Intelligence student, Department of Artificial Intelligence, 2026 to present (admitted on open merit)
+- University: Dawood University of Engineering and Technology, Karachi
+- Location: Karachi, Sindh, Pakistan; open to relocation and remote work
+- Languages: English, Sindhi and Urdu
+- Earlier education: Intermediate, D.J. Sindh Government Science College, Karachi (completed 2026); Secondary School Certificate Part Two, Noor Eastern Collegiate, Nawabshah (2024)
+- Areas of interest: Artificial Intelligence, Software Development, Programming, Machine Learning, Data Analytics, Technology
+- Skills he is building: C programming (variables, loops and conditionals, functions, problem-solving logic); Artificial Intelligence fundamentals, intelligent systems and mathematics for computing; data analysis fundamentals; Microsoft Word, Excel and PowerPoint; analytical thinking and logical reasoning, communication and teamwork, time management
+- Certificates of Participation: "AI Automation in E-Commerce" expert session, 28 October 2026 (organised by the IEEE Education Society, Dawood University of Engineering and Technology Student Chapter, with the Artificial Intelligence Community (AICP)); ICATS English Linguistics Contest 2020, 21 to 22 October 2020; 15th Maarif Inter-School Maths Olympiad, November 2019
+- Academic achievement: Secondary School Certificate Part Two Annual Examination 2024, Noor Eastern Collegiate, Nawabshah, Grade A1
 - Projects: three practice projects built with React and TypeScript: a Personal Task Manager, an Expense Tracker and a Weather Dashboard
-- Community: interested in taking part in and helping coordinate the AI Community (AICP) at DUET
-- Availability: open to internships and collaboration
+- Community: interested in taking part in and helping coordinate the Artificial Intelligence Community (AICP) at Dawood University of Engineering and Technology
+- Looking for: internships and entry-level opportunities in Artificial Intelligence, Software Development, Information Technology support, Marketing or Administration
 
-Contact: email abdullah17.imdad@gmail.com; phone and WhatsApp 0303-3313312 (+92 303 3313312); LinkedIn https://www.linkedin.com/in/abdullah-imdad-lakho-150347364/
+Contact: email abdullah17.imdad@gmail.com; WhatsApp through the message form in the Contact section; LinkedIn https://www.linkedin.com/in/abdullah-imdad-lakho-150347364/; Instagram https://www.instagram.com/abdullahimdadlakho; X https://x.com/AbdullahImdad_
 
-Accuracy notes: he is at the start of his degree. He has no professional work experience and does not claim professional expertise. The skills listed are subjects he is currently learning, and the areas of interest are study topics. The three projects are practice projects; the site claims no users, clients or results for them. The MISMO and ICATS entries are certificates of participation, not awards or rankings.
+Accuracy notes: he is at the start of his degree. He has no professional work experience and does not claim professional expertise. The skills listed are subjects he is currently learning, and the areas of interest are study topics. The three projects are practice projects; the site claims no users, clients or results for them. The three certificates are certificates of participation, not awards or rankings.
 
 ## Site sections
 
-- [Home](https://abdullah-imdad-lakho.vercel.app/#top): Name, degree, university, availability and headline numbers (6+ areas of focus, 18+ skills in progress, 3+ academic certificates)
-- [About](https://abdullah-imdad-lakho.vercel.app/#about): Short biography and education timeline
-- [Areas of Interest and Skills](https://abdullah-imdad-lakho.vercel.app/#work): Six areas of interest and four groups of skills in progress
-- [Projects](https://abdullah-imdad-lakho.vercel.app/#projects): Three practice projects, each with a short description and the technologies used
-- [How I Learn](https://abdullah-imdad-lakho.vercel.app/#experience): His four-step learning cycle: Learn, Build, Improve, Repeat
-- [Achievements](https://abdullah-imdad-lakho.vercel.app/#achievements): Certificates and academic milestones
-- [Contact](https://abdullah-imdad-lakho.vercel.app/#contact): Email, phone, LinkedIn and a message form that opens WhatsApp
+- [Home](https://abdullahimdadlakho.vercel.app/#top): Name, degree, university, availability and headline numbers (3 certificates of participation, 6 areas of interest, 1 academic achievement)
+- [About](https://abdullahimdadlakho.vercel.app/#about): Short biography, languages and education timeline
+- [Areas of Interest and Skills](https://abdullahimdadlakho.vercel.app/#work): Six areas of interest and four groups of skills he is building
+- [Projects](https://abdullahimdadlakho.vercel.app/#projects): Three practice projects, each with a short description and the technologies used
+- [How I Learn](https://abdullahimdadlakho.vercel.app/#experience): His four-step learning cycle: Learn, Build, Improve, Repeat
+- [Achievements](https://abdullahimdadlakho.vercel.app/#achievements): Certificates of participation and an academic achievement
+- [Contact](https://abdullahimdadlakho.vercel.app/#contact): Email, location and a message form that opens WhatsApp
 
 ## Profiles
 
 - [LinkedIn](https://www.linkedin.com/in/abdullah-imdad-lakho-150347364/): LinkedIn profile of Abdullah Imdad Lakho
+- [Instagram](https://www.instagram.com/abdullahimdadlakho): Instagram profile of Abdullah Imdad Lakho
+- [X](https://x.com/AbdullahImdad_): X (formerly Twitter) profile of Abdullah Imdad Lakho
 
 ## Optional
 
-- [Extended reference](https://abdullah-imdad-lakho.vercel.app/llms-full.txt): The same facts in more detail, section by section
+- [Extended reference](https://abdullahimdadlakho.vercel.app/llms-full.txt): The same facts in more detail, section by section

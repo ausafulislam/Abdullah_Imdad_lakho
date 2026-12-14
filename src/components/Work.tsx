@@ -81,11 +81,11 @@ export default function Work() {
                   <span className="eyebrow">Skills in Progress</span>
                 </span>
                 <span className="sr-only">: </span>
-                Skills I&apos;m building, one concept at a time.
+                Skills I am building, one concept at a time.
               </h3>
             </div>
             <p className="max-w-[22rem] text-sm leading-relaxed text-muted">
-              Learned through coursework, practice and steady, continuous learning.
+              Learned through coursework and practice.
             </p>
           </div>
 

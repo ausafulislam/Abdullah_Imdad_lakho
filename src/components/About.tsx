@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import { ArrowUpRight, BookOpen, GraduationCap, School, Users, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, BookOpen, GraduationCap, Presentation, School, Users, type LucideIcon } from "lucide-react";
 import { ABOUT, CONTACT, EDUCATION, type EducationIcon } from "../data/portfolio";
 import { gsap, useGSAP, MOTION_OK, REVEAL, REVEAL_START } from "../lib/gsap";
 
@@ -8,6 +8,7 @@ const ICONS: Record<EducationIcon, LucideIcon> = {
   book: BookOpen,
   school: School,
   community: Users,
+  session: Presentation,
 };
 
 export default function About() {
