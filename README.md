@@ -4,17 +4,17 @@
 
 # Abdullah Imdad Lakho: Portfolio
 
-**BS Artificial Intelligence student at DUET Karachi.** This repository is the source code of his
-personal portfolio website.
+**Bachelor of Science in Artificial Intelligence student at Dawood University of Engineering and
+Technology, Karachi.** This repository is the source code of his personal portfolio website.
 
-[![Live](https://img.shields.io/badge/live-abdullah--imdad--lakho.vercel.app-b7f332?style=flat-square)](https://abdullah-imdad-lakho.vercel.app/)
+[![Live](https://img.shields.io/badge/live-abdullahimdadlakho.vercel.app-b7f332?style=flat-square)](https://abdullahimdadlakho.vercel.app/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-7.3-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev)
 [![Tailwind](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![Vercel](https://img.shields.io/badge/hosted-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com)
 
-[**View the site**](https://abdullah-imdad-lakho.vercel.app/) ·
+[**View the site**](https://abdullahimdadlakho.vercel.app/) ·
 [**Source**](https://github.com/ausafulislam/Abdullah_Imdad_lakho) ·
 [**Report an issue**](https://github.com/ausafulislam/Abdullah_Imdad_lakho/issues)
 
@@ -25,8 +25,8 @@ personal portfolio website.
 ## Project overview
 
 A single-page portfolio that presents Abdullah's academic journey: who he is, his education, the
-areas he is interested in, the skills he is building, how he learns, his certificates and results,
-and how to get in touch.
+areas he is interested in, the skills he is building, a few practice projects, how he learns, his
+certificates, and how to get in touch.
 
 It is a fully static site. At build time React renders the page into **one self-contained
 `index.html`**, with all JavaScript and CSS inlined and the page content already in the HTML. It
@@ -35,32 +35,40 @@ needs no server and runs on any static host. In the browser, React takes over th
 
 ## About the portfolio owner
 
-**Abdullah Imdad Lakho** (also written Abdullah Imdad or Abdullah Lakho) is a first-semester
-BS Artificial Intelligence student at Dawood University of Engineering and Technology (DUET),
-Karachi, Pakistan.
+**Abdullah Imdad Lakho** (also written Abdullah Imdad or Abdullah Lakho) is a Bachelor of Science
+in Artificial Intelligence student at Dawood University of Engineering and Technology, Karachi,
+Pakistan, admitted on open merit in 2026.
 
-- **Education:** BS Artificial Intelligence, DUET (2026 – present); Intermediate, D.J. Sindh
-  Science College (completed); S.S.C.-II, Noor Eastern Collegiate, Nawabshah (2024)
+- **Education:** Bachelor of Science in Artificial Intelligence, Dawood University of Engineering
+  and Technology (2026 to present); Intermediate, D.J. Sindh Government Science College, Karachi
+  (completed 2026); Secondary School Certificate Part Two, Noor Eastern Collegiate, Nawabshah (2024)
 - **Interests:** artificial intelligence, software development, programming, machine learning,
-  data and analytics, technology
-- **Currently learning:** C programming, AI fundamentals, maths for computing, data-analysis
-  fundamentals and Microsoft Office tools
-- **Achievements:** Certificate of Participation, 15th Maarif Inter-School Maths Olympiad (2019);
-  Certificate of Participation, ICATS English Linguistics Contest 2020; S.S.C.-II Annual
-  Examination 2024, 884/1100, Grade A1
-- **Open to** internships and collaboration
+  data analytics, technology
+- **Currently learning:** C programming, Artificial Intelligence fundamentals, mathematics for
+  computing, data analysis fundamentals, and Microsoft Word, Excel and PowerPoint
+- **Achievements:** Certificates of Participation for the "AI Automation in E-Commerce" expert
+  session (October 2026), the ICATS English Linguistics Contest 2020 and the 15th Maarif
+  Inter-School Maths Olympiad (2019); Secondary School Certificate Part Two Annual Examination
+  2024, Grade A1
+- **Languages:** English, Sindhi and Urdu
+- **Projects:** three practice projects: a Personal Task Manager, an Expense Tracker and a
+  Weather Dashboard
+- **Open to** internships and collaboration, relocation and remote work
 
-All of this content lives in `src/data/portfolio.ts`.
+This content lives in `src/data/portfolio.ts`; the projects live in `src/data/projects.ts`.
 
 ## Features
 
 - **Sections:** Hero, About (with an education timeline), Areas of Interest and Skills in
-  Progress, How I Learn, Achievements, Contact, and Footer.
+  Progress, Projects, How I Learn, Achievements, Contact, and Footer.
 - **Pre-rendered HTML.** The full page content is in the HTML file, so it is readable without
   JavaScript (search engines, link previews, assistive technology, slow devices).
-- **Animated hero statistics.** The numbers count up from 0 to 6+, 18+ and 3+ when they come into
-  view.
-- **Oversized footer wordmark.** "Abdullah" set across the full content width, under the logo,
+- **Animated hero statistics.** The numbers count up from 0 to 3, 6 and 1 (certificates of
+  participation, areas of interest, academic achievement) when they come into view.
+- **Logo.** "Abdullah" in Plus Jakarta Sans ExtraBold, the site's own typeface, converted to
+  vector outlines (`public/logo.svg`), so it looks the same everywhere without loading a font. The
+  favicon and app icons use its letter "A".
+- **Oversized footer wordmark.** "Abdullah" set across the full content width, under the name,
   navigation and contact links.
 - **Smooth scrolling and navigation.** Lenis smooth scrolling; the navbar marks the current
   section, and in-page links move keyboard focus to the section they open.
@@ -75,11 +83,26 @@ All of this content lives in `src/data/portfolio.ts`.
 
 ### Contact form
 
-The form has **no backend**. Submitting it composes the enquiry and opens
-`https://wa.me/923033313312` in a new tab, where the visitor presses send. The site transmits
+**Get in Touch** opens the visitor's email app (`mailto:`), and **Send via WhatsApp** opens the
+message form. The phone number is never shown as text on the page.
+
+The form has **no backend**. Submitting it composes the enquiry and opens WhatsApp (`wa.me`) in
+a new tab with the message filled in, where the visitor presses send. The site transmits
 nothing itself. The confirmation panel also offers copy-to-clipboard and `mailto:` fallbacks in
 case the tab is blocked or WhatsApp is missing. To use a form service instead, replace
 `handleSubmit` in `src/components/Contact.tsx`.
+
+### Projects section
+
+Three cards, one per practice project. Each card shows a preview image, the project's name, a
+short description, the technologies used, and **Live Demo** and **GitHub** buttons. The preview
+images are drawn in code (`src/components/ProjectPreviews.tsx`), so they stay sharp at any size
+and add no image downloads.
+
+The projects themselves are not part of this site. Their text and links live in
+`src/data/projects.ts`: put each URL in `links.live` and `links.github`. Until a URL is added, its
+button is shown but is not clickable, and screen readers announce it as "link coming soon". Once
+added, links open in a new tab.
 
 ## Technologies used
 
@@ -115,7 +138,7 @@ Defined in `@theme` at the top of `src/index.css`. Minimal and monochrome, with 
 index.html                 # <head>: SEO meta, Open Graph, icons, JSON-LD, preloads, intro guard
 vite.config.ts             # Vite config + the build-time pre-render plugin
 public/                    # copied to dist/ as is
-  logo.svg                 # official logo (vector)
+  logo.svg                 # "Abdullah" logo (vector)
   favicon.ico favicon.svg apple-touch-icon.png
   icon-192.png icon-512.png icon-maskable-512.png site.webmanifest
   robots.txt sitemap.xml   # crawl rules and sitemap
@@ -129,26 +152,28 @@ src/
   App.tsx                  # section order, skip link, smooth-scroll provider
   index.css                # Tailwind import, @theme tokens, component classes
   data/portfolio.ts        # all portfolio content (edit this first)
+  data/projects.ts         # the three projects: text, technologies, GitHub and live links
   lib/gsap.ts              # GSAP + ScrollTrigger setup and shared reveal presets
   hooks/usePortfolio.ts    # useMediaQuery, useScrolledPast
   utils/cn.ts              # class-name helper
-  components/              # Navbar Hero About Work Process Achievements Contact Footer
-                           # SmoothScroll ErrorBoundary icons
+  components/              # Navbar Hero About Work Projects Process Achievements Contact Footer
+                           # ProjectPreviews SmoothScroll ErrorBoundary icons
 ```
 
 | Image | Used for |
 | --- | --- |
-| `abdullah-hero-portrait.webp` (+ `-640`) | Hero on tablet and desktop. An AI-generated black-and-white studio portrait, made with Abdullah's own photo (`avatar.jpeg`) as the reference. Phones show a text-only hero and never download it. |
+| `abdullah-hero-photo.webp` | Hero on tablet and desktop: a black-and-white portrait of Abdullah, cut out onto the light disc so his head rises above it (544×680, the full detail of the original photo). Phones show a text-only hero and never download it. |
 | `abdullah-about.webp` | About section: his real photo, cropped and converted to black and white |
 | `avatar.jpeg` | Original photo; also the `Person` image in the structured data |
 | `og-image.png` | 1200×630 social preview card |
-| `hero-portrait.png`, `interest-*.svg` | Artwork from the previous design, kept but currently unused |
+| `abdullah-hero-portrait.webp` (+ `-640`), `hero-portrait.png`, `interest-*.svg` | Artwork from earlier designs (including the previous hero portrait), kept but currently unused |
 
 **Where to edit**
 
 | To change | Edit |
 | --- | --- |
 | Any profile, section or contact content | `src/data/portfolio.ts` |
+| Projects: names, descriptions, technologies, GitHub and live links | `src/data/projects.ts` |
 | Section headings | the section's component in `src/components/` |
 | Colours, type, buttons | `@theme` and component classes in `src/index.css` |
 | Animation presets | `src/lib/gsap.ts`, plus each section's `useGSAP` block |
@@ -210,7 +235,7 @@ What `npm run build` does:
 3. **Hydrates in the browser.** `src/main.tsx` attaches React to the existing markup with
    `hydrateRoot` instead of rendering it again.
 
-The output is `dist/index.html` (about 488 kB, or 151 kB gzipped, including the pre-rendered
+The output is `dist/index.html` (about 536 kB, or 162 kB gzipped, including the pre-rendered
 markup) plus the public assets. Components must stay safe to render on the server: browser-only
 code (`window`, `document`, GSAP, Lenis) belongs in `useGSAP` or `useEffect`, never in the render
 body.
@@ -231,7 +256,7 @@ The setup follows Google's [Search Essentials](https://developers.google.com/sea
 | --- | --- |
 | Title, meta description, self-referencing canonical, robots directives, `lang` | `index.html` |
 | Open Graph and Twitter/X card with a 1200×630 image | `index.html`, `public/images/og-image.png` |
-| Favicons and web app manifest, generated from the official logo | `public/favicon.*`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` |
+| Favicons and web app manifest, with the letter "A" from the logo; bump their `?v=` in `index.html` when they change | `public/favicon.*`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` |
 | Structured data (JSON-LD) | `index.html` |
 | Crawl rules and sitemap | `public/robots.txt`, `public/sitemap.xml` |
 | Pre-rendered content | `vite.config.ts`, `src/entry-server.tsx` |
@@ -243,19 +268,19 @@ The setup follows Google's [Search Essentials](https://developers.google.com/sea
 - **Descriptive headings.** One `<h1>` (his name), one `<h2>` per section and `<h3>`/`<h4>` for
   items. Each section heading includes its label, for example "About Me: Building a strong
   foundation, one concept at a time."
-- **Structured data.** A single `@graph` with `WebSite`, `ProfilePage` (Google's markup for a
-  page about one person), `Person` and `CollegeOrUniversity`. The `Person` covers his name and
-  alternate names, photo, LinkedIn, email, phone, city, his DUET affiliation, previous schools
-  and the topics he is learning. DUET is identified by its official website and Wikipedia
-  article. The markup describes only what the page shows. Valid markup makes a page *eligible*
-  for rich results; Google decides whether to show them.
+- **Structured data.** A single `@graph` with `WebSite`, `ProfilePage` (Google's markup for a page
+  about one person), `Person` and `CollegeOrUniversity`. The `Person` covers his name and
+  alternate names, photo, LinkedIn, Instagram and X profiles, email, city, his university,
+  previous schools, languages and the topics he is learning. The university is identified by its
+  official website and Wikipedia article. The markup describes only what the page shows. Valid
+  markup makes a page *eligible* for rich results; Google decides whether to show them.
 - **Crawl rules.** `robots.txt` lets every crawler access everything, including CSS, JavaScript
   and images, and points to the sitemap. The sitemap lists the one real URL and the date it last
   changed.
 - **What is deliberately absent:** a `keywords` meta tag (Google ignores it), hidden text, and
   keyword repetition. Names and keywords appear only where they read naturally.
-- The title (73 characters) and description (185 characters) are longer than Google typically
-  displays, so results may shorten or rewrite them. The most important words come first.
+- The title is 63 characters. The description (201 characters) is longer than Google typically
+  displays, so results may shorten or rewrite it. The most important words come first.
 
 **Keeping it accurate**
 
@@ -287,14 +312,14 @@ assistants and answer features describe Abdullah correctly. Google's
 says AI Overviews and AI Mode rely on the same systems as regular Search: there is no special
 markup or file to add. The work here is therefore about clarity and consistency.
 
-- **One consistent identity.** Name, title ("BS Artificial Intelligence student at DUET
-  Karachi"), university, location and contact details match across the visible page, the
-  metadata, the JSON-LD and the llms files.
-- **Plain factual statements on the page:** who he is, what and where he studies, his stage
-  (first semester), his interests, the skills he is learning (presented as in progress),
-  achievements with dates and details, and that he is open to internships and collaboration.
-- **Clear entity links.** `sameAs` points to his LinkedIn, and DUET is identified by its official
-  website and Wikipedia article.
+- **One consistent identity.** Name, title ("Bachelor of Science in Artificial Intelligence
+  student at Dawood University of Engineering and Technology, Karachi"), university, location and
+  contact details match across the visible page, the metadata, the JSON-LD and the llms files.
+- **Plain factual statements on the page:** who he is, what and where he studies, his interests,
+  the skills he is learning (presented as in progress), achievements with dates and details, the
+  languages he speaks, and that he is open to internships and collaboration.
+- **Clear entity links.** `sameAs` points to his LinkedIn, Instagram and X profiles, and the
+  university is identified by its official website and Wikipedia article.
 - **Readable without JavaScript or motion.** The content is pre-rendered, and the animations
   only enhance it. They are switched off for reduced motion.
 - **`llms.txt` and `llms-full.txt`** follow the [llmstxt.org](https://llmstxt.org/) format: a
@@ -304,9 +329,9 @@ markup or file to add. The work here is therefore about clarity and consistency.
 - **No FAQ block.** Every answer it would give (who he is, what and where he studies, his
   interests, his availability) is already stated in the visible sections. Repeating them would
   add text only for search engines.
-- **Honesty guardrails.** There are no invented roles, projects or awards. The olympiad and
-  contest certificates are labelled as participation, and the llms files ask AI tools not to
-  present him as a professional.
+- **Honesty guardrails.** There are no invented roles, clients or awards, and the projects are
+  presented as practice projects. The olympiad and contest certificates are labelled as
+  participation, and the llms files ask AI tools not to present him as a professional.
 
 To see how the site appears in Google's AI features, use Search Console's
 [Generative AI performance report](https://support.google.com/webmasters/answer/16984139).
@@ -363,15 +388,15 @@ To see how the site appears in Google's AI features, use Search Console's
   fill the content width exactly at any size, with no horizontal overflow.
 - Safe-area insets are respected on notched phones.
 - **Performance:** the font is preloaded, self-hosted and a single variable file. Images are WebP.
-  On tablet and desktop the hero portrait (640/960 px) is preloaded with high priority. On phones
-  the About photo is the first image on screen, so it is not lazy-loaded. Every image declares
-  its width and height, so the layout doesn't shift.
+  On tablet and desktop the hero portrait (544×680 px, about 31 kB) is preloaded with high
+  priority. On phones the About photo is the first image on screen, so it is not lazy-loaded.
+  Every image declares its width and height, so the layout doesn't shift.
 - Tested at 360, 390, 480, 768, 1024, 1280, 1440 and 1920 px wide, with and without reduced
   motion.
 
 ## Deployment
 
-The production site is <https://abdullah-imdad-lakho.vercel.app/>, hosted on Vercel.
+The production site is <https://abdullahimdadlakho.vercel.app/>, hosted on Vercel.
 
 - Vercel detects Vite automatically: the build command is `npm run build` and the output
   directory is `dist`. Pre-rendering is part of `vite build`, so no extra configuration or
@@ -382,10 +407,12 @@ The production site is <https://abdullah-imdad-lakho.vercel.app/>, hosted on Ver
 
 ## Contact and social links
 
-- Website: <https://abdullah-imdad-lakho.vercel.app/>
+- Website: <https://abdullahimdadlakho.vercel.app/>
 - Email: [abdullah17.imdad@gmail.com](mailto:abdullah17.imdad@gmail.com)
-- Phone and WhatsApp: [+92 303 3313312](https://wa.me/923033313312)
+- WhatsApp: [message on WhatsApp](https://wa.me/923033313312)
 - LinkedIn: [linkedin.com/in/abdullah-imdad-lakho-150347364](https://www.linkedin.com/in/abdullah-imdad-lakho-150347364/)
+- Instagram: [instagram.com/abdullahimdadlakho](https://www.instagram.com/abdullahimdadlakho)
+- X: [x.com/AbdullahImdad_](https://x.com/AbdullahImdad_)
 
 ## License
 

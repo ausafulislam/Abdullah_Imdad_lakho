@@ -1,10 +1,10 @@
-# robots.txt for https://abdullah-imdad-lakho.vercel.app/
+# robots.txt for https://abdullahimdadlakho.vercel.app/
 # Portfolio of Abdullah Imdad Lakho. Everything on this static site is public
 # and meant to be crawled, including its CSS, JavaScript, fonts and images.
 
 User-agent: *
 Allow: /
 
-Sitemap: https://abdullah-imdad-lakho.vercel.app/sitemap.xml
+Sitemap: https://abdullahimdadlakho.vercel.app/sitemap.xml
 
 # A plain-text summary for AI assistants is published at /llms.txt.

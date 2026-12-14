@@ -93,7 +93,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-line bg-[#fafafa] py-1.5 pl-3 pr-3.5 text-[0.8125rem] font-medium text-ink"
           >
             <span aria-hidden="true" className="h-2 w-2 rounded-full bg-lime" />
-            Available for internships &amp; collaboration
+            Available for internships and collaboration
           </p>
 
           <h1 id="hero-title" className="t-display mt-6 md:mt-7">
@@ -141,15 +141,9 @@ export default function Hero() {
               >
                 <dt className="order-2 mt-1 text-[0.8125rem] leading-snug text-muted">{stat.label}</dt>
                 <dd className="order-1 text-[1.5rem] font-bold leading-none tracking-[-0.03em] tabular-nums sm:text-[1.625rem]">
-                  <span className="sr-only">
+                  <span className="sr-only">{stat.value}</span>
+                  <span aria-hidden="true" data-hero="count" data-value={stat.value}>
                     {stat.value}
-                    {stat.suffix}
-                  </span>
-                  <span aria-hidden="true">
-                    <span data-hero="count" data-value={stat.value}>
-                      {stat.value}
-                    </span>
-                    {stat.suffix}
                   </span>
                 </dd>
               </div>
@@ -159,20 +153,16 @@ export default function Hero() {
 
         {/* Portrait — tablet and up. Phones get a text-only hero and download nothing:
             the WebP <source> is media-gated and the <img> fallback is an inline 1×1 GIF.
-            The light disc is part of the image, so the hoodie is trimmed exactly on its arc. */}
+            The light disc is part of the image, so the coat is trimmed exactly on its arc.
+            One 544×680 file: that is all the detail the original photo has, so no upscaled sizes. */}
         <div data-hero="portrait" className="hidden md:block md:self-center md:py-8 lg:py-10">
           <picture>
-            <source
-              media="(min-width: 48rem)"
-              type="image/webp"
-              srcSet="/images/abdullah-hero-portrait-640.webp 640w, /images/abdullah-hero-portrait.webp 960w"
-              sizes="(min-width: 80rem) 33rem, 42vw"
-            />
+            <source media="(min-width: 48rem)" type="image/webp" srcSet="/images/abdullah-hero-photo.webp" />
             <img
               src={BLANK}
-              alt="Black-and-white portrait of Abdullah Imdad Lakho, BS Artificial Intelligence student at DUET Karachi"
-              width={960}
-              height={1200}
+              alt="Black-and-white portrait of Abdullah Imdad Lakho"
+              width={544}
+              height={680}
               fetchPriority="high"
               decoding="async"
               className="ml-auto block h-auto w-full max-w-[33rem]"

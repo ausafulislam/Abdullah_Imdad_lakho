@@ -95,9 +95,9 @@ export default function Navbar() {
           <img
             src="/logo.svg"
             alt="Abdullah Imdad Lakho, home"
-            width={252}
-            height={183}
-            className="h-[1.4rem] w-auto md:h-6"
+            width={257}
+            height={48}
+            className="h-[1.125rem] w-auto md:h-[1.1875rem]"
           />
         </a>
 

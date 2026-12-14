@@ -7,7 +7,6 @@ import {
   Mail,
   MapPin,
   MessageCircle,
-  Phone,
   RotateCcw,
   Send,
   X,
@@ -170,28 +169,36 @@ export default function Contact() {
             </h2>
             <span aria-hidden="true" className="hidden h-20 w-px bg-white/15 lg:block" />
             <p data-contact="item" className="max-w-[28rem] text-[0.9375rem] leading-relaxed text-white/65">
-              Have a project, an idea, or just a question? Feel free to reach out. I&apos;m always happy to talk
-              technology, collaborate, or help where I can.
+              Have a project, an idea or just a question? Feel free to reach out. I am always happy to talk about
+              technology, collaborate or help where I can.
             </p>
+            {/* "Get in Touch" opens an email; "Send via WhatsApp" opens the message form below. */}
             <div data-contact="cta" className="flex flex-wrap gap-3 lg:flex-col lg:items-stretch">
+              <a href={MAILTO_URL} className="btn btn-lime">
+                Get in Touch<span className="sr-only"> by email</span>
+                <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
+              </a>
               <button
                 type="button"
                 aria-expanded={formOpen}
                 aria-controls="contact-panel"
                 onClick={() => setFormOpen((v) => !v)}
-                className="btn btn-lime"
+                className="btn btn-ghost-dark"
               >
-                {formOpen ? "Close form" : "Get In Touch"}
-                {formOpen ? (
-                  <X className="h-4 w-4" aria-hidden="true" />
-                ) : (
-                  <ArrowRight className="btn-arrow h-4 w-4" aria-hidden="true" />
-                )}
+                {/* Both labels share one grid cell, so the button keeps the width of the longer
+                    one and the text beside it doesn't reflow when the form opens or closes.
+                    The hidden label is `visibility: hidden`, so screen readers only hear the visible one. */}
+                <span className="grid">
+                  <span className={cn("col-start-1 row-start-1 inline-flex items-center justify-center gap-2", formOpen && "invisible")}>
+                    <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                    Send via WhatsApp
+                  </span>
+                  <span className={cn("col-start-1 row-start-1 inline-flex items-center justify-center gap-2", !formOpen && "invisible")}>
+                    <X className="h-4 w-4" aria-hidden="true" />
+                    Close form
+                  </span>
+                </span>
               </button>
-              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-ghost-dark">
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                Send via WhatsApp<span className="sr-only"> (opens in a new tab)</span>
-              </a>
             </div>
           </div>
 
@@ -203,12 +210,6 @@ export default function Contact() {
               <a href={MAILTO_URL} className="group inline-flex items-center gap-3 text-white/80 transition-colors hover:text-white">
                 <Mail className="h-4 w-4 text-lime" aria-hidden="true" />
                 <span className="break-all">{CONTACT.email}</span>
-              </a>
-            </li>
-            <li>
-              <a href={CONTACT.phoneHref} className="inline-flex items-center gap-3 text-white/80 transition-colors hover:text-white">
-                <Phone className="h-4 w-4 text-lime" aria-hidden="true" />
-                {CONTACT.phoneDisplay}
               </a>
             </li>
             <li className="inline-flex items-center gap-3 text-white/80">

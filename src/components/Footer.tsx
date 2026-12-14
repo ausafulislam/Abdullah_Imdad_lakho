@@ -1,16 +1,17 @@
 import { useRef } from "react";
-import { ArrowUp, ExternalLink, Mail, Phone } from "lucide-react";
+import { ArrowUp, ExternalLink, Mail } from "lucide-react";
 import { CONTACT, MAILTO_URL, NAV_LINKS, PROFILE } from "../data/portfolio";
 import { useScrolledPast } from "../hooks/usePortfolio";
 import { gsap, useGSAP, MOTION_OK } from "../lib/gsap";
 import { useSmoothScroll } from "./SmoothScroll";
-import { LinkedInIcon } from "./icons";
+import { InstagramIcon, LinkedInIcon, XIcon } from "./icons";
 import { cn } from "../utils/cn";
 
 const SOCIALS = [
   { label: "LinkedIn", href: CONTACT.linkedin, external: true, Icon: LinkedInIcon },
+  { label: "Instagram", href: CONTACT.instagram, external: true, Icon: InstagramIcon },
+  { label: "X, formerly Twitter", href: CONTACT.x, external: true, Icon: XIcon },
   { label: "Email", href: MAILTO_URL, external: false, Icon: Mail },
-  { label: "Phone", href: CONTACT.phoneHref, external: false, Icon: Phone },
 ];
 
 export default function Footer() {
@@ -39,9 +40,10 @@ export default function Footer() {
     <>
       <footer ref={footerRef} className="border-t border-line pb-[env(safe-area-inset-bottom,0px)]">
         <div className="shell pt-10 sm:pt-12">
-          <div className="flex flex-col gap-8 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center">
+          {/* Three columns from xl: below that the full title would squeeze the name block, so it stacks. */}
+          <div className="flex flex-col gap-8 xl:grid xl:grid-cols-[1fr_auto_1fr] xl:items-center">
             <a href="#top" className="flex w-fit items-center gap-4 rounded-md">
-              <img src="/logo.svg" alt="" width={252} height={183} className="h-7 w-auto" />
+              <img src="/favicon.svg" alt="" width={64} height={64} className="h-10 w-10 rounded-[10px] border border-line" />
               <span>
                 <span className="block text-base font-semibold tracking-[-0.015em]">{PROFILE.name}</span>
                 <span className="block text-[0.8125rem] text-muted">{PROFILE.title}</span>
@@ -60,7 +62,7 @@ export default function Footer() {
               </ul>
             </nav>
 
-            <ul className="flex gap-2 lg:justify-end">
+            <ul className="flex gap-2 xl:justify-end">
               {SOCIALS.map(({ label, href, external, Icon }) => (
                 <li key={label}>
                   <a

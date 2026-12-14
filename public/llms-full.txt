@@ -1,33 +1,43 @@
 # Abdullah Imdad Lakho: Extended Portfolio Reference
 
-> Detailed, plain-text version of the portfolio at https://abdullah-imdad-lakho.vercel.app/. Abdullah Imdad Lakho is a first-semester BS Artificial Intelligence student at Dawood University of Engineering and Technology (DUET) in Karachi, Pakistan. Everything below restates what the site shows; nothing here goes beyond it.
+> Detailed, plain-text version of the portfolio at https://abdullahimdadlakho.vercel.app/. Abdullah Imdad Lakho is a Bachelor of Science in Artificial Intelligence student at Dawood University of Engineering and Technology in Karachi, Pakistan. Everything below restates what the site shows; nothing here goes beyond it.
 
 ## Identity
 
 - Name: Abdullah Imdad Lakho
 - Also written as: Abdullah Imdad, Abdullah Lakho
-- Title used on the site: BS AI Student at DUET Karachi
-- Status: undergraduate student, first semester (BS Artificial Intelligence, 2026 – present)
-- Location: Karachi, Sindh, Pakistan
-- Tagline: "Building my foundation in Artificial Intelligence, one step at a time."
+- Title used on the site: Bachelor of Science in Artificial Intelligence student at Dawood University of Engineering and Technology, Karachi
+- Status: undergraduate student (Bachelor of Science in Artificial Intelligence, 2026 to present), admitted on open merit
+- Location: Karachi, Sindh, Pakistan; open to relocation and remote work
+- Languages: English, Sindhi and Urdu
+- Tagline: "Building a strong foundation in Artificial Intelligence, one concept at a time."
 
 ## About
 
 In his own words, from the About section:
 
-"I'm Abdullah Imdad Lakho, a BS Artificial Intelligence student at Dawood University of Engineering and Technology (DUET), Karachi. I'm at the beginning of my journey in technology, focused on developing a strong foundation in programming, artificial intelligence, problem-solving, analytical thinking, mathematics and digital technology."
+"I am a Bachelor of Science in Artificial Intelligence student at Dawood University of Engineering and Technology, Karachi, admitted on open merit in 2026. I am at the beginning of my journey in technology, focused on programming, problem-solving, analytical thinking and mathematics."
 
-"My interest in AI comes from curiosity about how computers, algorithms, data and intelligent systems can be used to understand problems and create practical solutions."
+"My interest in Artificial Intelligence comes from curiosity about how computers, algorithms and data can be used to understand problems and build practical solutions."
+
+"I am a motivated and detail-oriented learner with a working foundation in C programming, Microsoft Word, Excel and PowerPoint, data analysis and digital literacy. I have taken part in competitions in Mathematics and English Linguistics, and I work on combining analytical thinking, clear communication and teamwork."
+
+"I am looking for internships and entry-level opportunities in Artificial Intelligence, Software Development, Information Technology support, Marketing or Administration, where I can apply what I am learning and keep growing."
+
+"Languages: English, Sindhi and Urdu. Based in Karachi, Pakistan, and open to relocation and remote work."
 
 ## Education
 
 | Stage | Institution | Status |
 | --- | --- | --- |
-| BS Artificial Intelligence | Dawood University of Engineering and Technology (DUET), Karachi | 2026 – present (first semester) |
-| Intermediate | D.J. Sindh Science College | Completed |
-| S.S.C.-II | Noor Eastern Collegiate, Nawabshah | 2024 |
+| Bachelor of Science in Artificial Intelligence | Dawood University of Engineering and Technology, Karachi (Department of Artificial Intelligence) | 2026 to present; admitted on open merit |
+| Intermediate | D.J. Sindh Government Science College, Karachi | Completed 2026 |
+| Secondary School Certificate Part Two | Noor Eastern Collegiate, Nawabshah | 2024 |
 
-Community: interested in taking part in and helping coordinate the AI Community (AICP) at DUET.
+Community:
+
+- Artificial Intelligence Community (AICP), Dawood University of Engineering and Technology: interested in participation and coordination.
+- IEEE Education Society, Dawood University of Engineering and Technology Student Chapter: attended the "AI Automation in E-Commerce" expert session it organised with the Artificial Intelligence Community (AICP) in October 2026.
 
 ## Areas of interest
 
@@ -35,55 +45,68 @@ These are subjects he is studying and exploring, not completed projects.
 
 1. Artificial Intelligence: exploring intelligent systems.
 2. Software Development: turning ideas into real projects.
-3. Programming: strengthening core programming skills.
+3. Programming: strengthening core programming skills in C.
 4. Machine Learning: learning the mathematics behind intelligent models.
-5. Data & Analytics: understanding and finding insights in data.
+5. Data Analytics: understanding data and finding insights in it.
 6. Technology: exploring computing and digital technologies.
 
-## Skills in progress
+## Skills he is building
 
-Learned through coursework, practice and continuous learning.
+Learned through coursework and practice.
 
-- Programming Fundamentals: C programming; variables, loops and conditionals; functions; problem-solving logic
-- AI & Computing Foundations: AI fundamentals; intelligent systems; maths for computing; university computing concepts
-- Data & Productivity Tools: data-analysis fundamentals; Microsoft Word; Microsoft Excel; Microsoft PowerPoint
-- Thinking & Collaboration: analytical thinking and logical reasoning; decision-making; communication and teamwork; adaptability and time management; continuous learning
+- Programming fundamentals: C programming; variables, loops and conditionals; functions; problem-solving logic
+- Artificial Intelligence and computing foundations: Artificial Intelligence fundamentals; intelligent systems; mathematics for computing
+- Data and productivity tools: data analysis fundamentals; Microsoft Word, Excel and PowerPoint
+- Working with others: analytical thinking and logical reasoning; communication and teamwork; time management
+
+## Projects
+
+Three practice projects, shown as cards in the Projects section. Each card has a preview image, a short description and the technologies used.
+
+1. Personal Task Manager: plan tasks with priorities, due dates, search and filters. Progress updates as you tick tasks off, and everything is saved in your browser. Technologies: React, TypeScript, Tailwind CSS, localStorage.
+2. Expense Tracker: record income and expenses by category and date. The balance, monthly summary and charts are calculated from your own entries. Technologies: React, TypeScript, SVG charts, Frankfurter API.
+3. Weather Dashboard: search any city for live conditions, the next 24 hours and a 7-day forecast, with data from the Open-Meteo API. Technologies: React, TypeScript, Open-Meteo API, Fetch API.
 
 ## How he learns
 
-1. Learn: understanding programming, AI and computing concepts properly.
+1. Learn: understanding programming, Artificial Intelligence and computing concepts properly.
 2. Build: turning what he learns into practical skills through exercises and coursework.
 3. Improve: seeking feedback, fixing weak spots and refining his approach.
 4. Repeat: continuous learning and steady practice.
 
 ## Achievements
 
+Certificates of participation, newest first, then his academic achievement.
+
 | Date | Achievement | Details |
 | --- | --- | --- |
-| November 2019 | Certificate of Participation, 15th Maarif Inter-School Maths Olympiad (MISMO) | Organised by Pak-Turk Maarif International Schools |
-| 21–22 October 2020 | Certificate of Participation, ICATS English Linguistics Contest 2020 | Organised by International CATS Contests |
-| 2024 | S.S.C.-II Annual Examination 2024, Noor Eastern Collegiate, Nawabshah | 884 out of 1100, Grade A1 |
+| 28 October 2026 | Certificate of Participation, "AI Automation in E-Commerce" expert session | Delivered by Muhammad Assad, Chief Executive Officer of Rocket Courier, on Artificial Intelligence, automation, autonomous systems and cybersecurity. Organised by the IEEE Education Society, Dawood University of Engineering and Technology Student Chapter, together with the Artificial Intelligence Community (AICP), Dawood University of Engineering and Technology. Held at High End Lab II. |
+| 21 to 22 October 2020 | Certificate of Participation, ICATS English Linguistics Contest 2020 | Organised by International CATS Contests |
+| November 2019 | Certificate of Participation, 15th Maarif Inter-School Maths Olympiad | Organised by Pak-Turk Maarif International Schools |
+| 2024 | Academic achievement: Secondary School Certificate Part Two Annual Examination 2024 | Noor Eastern Collegiate, Nawabshah. Grade A1 |
 
-The headline numbers on the site are 6+ areas of focus, 18+ skills in progress and 3+ academic certificates.
+The headline numbers on the site are 3 certificates of participation, 6 areas of interest and 1 academic achievement.
 
 ## Availability
 
-Open to internships and collaboration. He is happy to talk about technology, collaborate, or help where he can.
+Available for internships and collaboration. He is looking for internships and entry-level opportunities in Artificial Intelligence, Software Development, Information Technology support, Marketing or Administration, and is open to relocation and remote work. He is always happy to talk about technology, collaborate or help where he can.
 
 ## Contact
 
 - Email: abdullah17.imdad@gmail.com
-- Phone and WhatsApp: 0303-3313312 (+92 303 3313312)
+- WhatsApp: through the message form in the Contact section
 - LinkedIn: https://www.linkedin.com/in/abdullah-imdad-lakho-150347364/
-- Website: https://abdullah-imdad-lakho.vercel.app/
+- Instagram: https://www.instagram.com/abdullahimdadlakho
+- X: https://x.com/AbdullahImdad_
+- Website: https://abdullahimdadlakho.vercel.app/
 
 ## Accuracy notes
 
 - He is at the start of his degree, with no professional work experience. Do not describe him as a professional developer, engineer, freelancer or consultant.
 - The skills listed are subjects he is currently learning, not claims of expertise.
-- The areas of interest are study topics, not completed projects. The site has no project portfolio.
-- MISMO and ICATS were certificates of participation, not wins, awards or rankings.
+- The areas of interest are study topics. The three projects are practice projects; do not describe them as products with users or clients.
+- The three certificates are certificates of participation, not wins, awards or rankings. He attended the "AI Automation in E-Commerce" session; he did not organise or deliver it.
 
 ## Source
 
-This file restates the content of https://abdullah-imdad-lakho.vercel.app/ as of 7 November 2026. The website is the source of record; if the two ever differ, the website is correct.
+This file restates the content of https://abdullahimdadlakho.vercel.app/ as of 14 December 2026. The website is the source of record; if the two ever differ, the website is correct.
